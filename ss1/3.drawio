@@ -1,0 +1,45 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0" version="28.2.7">
+  <diagram name="Page-1" id="fvkzBhOv-eiO5qRQrCNU">
+    <mxGraphModel dx="1034" dy="652" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="VvVRabBFlysIftNcM1Gw-1" value="Bắt đầu" style="ellipse;aspect=fixed;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="95" y="20" width="72" height="72" as="geometry" />
+        </mxCell>
+        <mxCell id="VvVRabBFlysIftNcM1Gw-2" value="Nhập vào 2 số nguyên a, b" style="strokeWidth=2;shape=process;whiteSpace=wrap;size=0.04;" vertex="1" parent="1">
+          <mxGeometry x="20" y="142" width="221" height="39" as="geometry" />
+        </mxCell>
+        <mxCell id="VvVRabBFlysIftNcM1Gw-3" value="Tính tổng: sum = a + b" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="20" y="231" width="222" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="VvVRabBFlysIftNcM1Gw-4" value="Xuất tổng ra màn hình" style="strokeWidth=2;shape=process;whiteSpace=wrap;size=0.04;" vertex="1" parent="1">
+          <mxGeometry x="35" y="335" width="193" height="39" as="geometry" />
+        </mxCell>
+        <mxCell id="VvVRabBFlysIftNcM1Gw-5" value="Kết thúc" style="ellipse;aspect=fixed;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="92" y="424" width="77" height="77" as="geometry" />
+        </mxCell>
+        <mxCell id="VvVRabBFlysIftNcM1Gw-6" value="" style="curved=1;startArrow=none;endArrow=block;exitX=0.5;exitY=1;entryX=0.5;entryY=0;rounded=0;" edge="1" parent="1" source="VvVRabBFlysIftNcM1Gw-1" target="VvVRabBFlysIftNcM1Gw-2">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="VvVRabBFlysIftNcM1Gw-7" value="" style="curved=1;startArrow=none;endArrow=block;exitX=0.5;exitY=1;entryX=0.5;entryY=0;rounded=0;" edge="1" parent="1" source="VvVRabBFlysIftNcM1Gw-2" target="VvVRabBFlysIftNcM1Gw-3">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="VvVRabBFlysIftNcM1Gw-8" value="" style="curved=1;startArrow=none;endArrow=block;exitX=0.5;exitY=1;entryX=0.5;entryY=0;rounded=0;" edge="1" parent="1" source="VvVRabBFlysIftNcM1Gw-3" target="VvVRabBFlysIftNcM1Gw-4">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="VvVRabBFlysIftNcM1Gw-9" value="" style="curved=1;startArrow=none;endArrow=block;exitX=0.5;exitY=1;entryX=0.5;entryY=0;rounded=0;" edge="1" parent="1" source="VvVRabBFlysIftNcM1Gw-4" target="VvVRabBFlysIftNcM1Gw-5">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
